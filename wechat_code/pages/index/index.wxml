@@ -1,0 +1,79 @@
+<view class="index-container">
+    <view class="content">
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{true}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#33333330'   indicator-active-color="#ff746d"   autoplay="{{true}}"  circular="{{true}}">
+        <swiper-item class="swiper-item"  wx:for="{{swiperList}}" wx:if="{{index<=2}}" wx:key="index"     >
+            <image src="{{item.img}}" mode="aspectFill"   class="swiper-img"></image>
+            <view   wx:if="true"  class="swiper-title">{{item.title}}</view>
+        </swiper-item>
+    </swiper>
+
+<!-- 菜单栏menu -->
+
+
+        <view wx:if="{{true}}"   class="grid-box">
+
+            <view wx:for="{{frontMenuList}}" wx:key="index" class="grid-box-item">
+                <view wx:if="{{item.child.length >1}}" data-item="{{item}}" bind:tap="selectTap">
+                    <text class="iconfont {{item.fontClass}} grid-icon" />
+                    <text class="item-munu">{{item.menu}}</text>
+                </view>
+
+                <view wx:else="" data-item="{{item}}" bind:tap="menuTap">
+                    <text class="iconfont {{item.fontClass}} grid-icon" />
+                    <text class="item-munu">{{item.menu}}</text>
+                </view>
+
+            </view>
+
+            <com-popup id="bottomFrame" className="buttom-popup">
+                <view bind:tap="cancelShow" style="display: flex;justify-content: flex-end;margin:20rpx 40rpx 0 0;">取消</view>
+                <view data-myitem="{{myitem}}" bind:tap="tomenuTap" wx:for="{{childItem}}" wx:for-item="myitem" wx:for-index="childindex" style="height: 100%;height: 88rpx;margin:20rpx 0;text-align: center;line-height: 88rpx;border-width: 0 0 2rpx 0;border-style: solid;border-color: #eee;" wx:key="childindex">
+                    {{myitem.menu}}
+                </view>
+
+
+            </com-popup>
+
+
+
+        </view>
+
+
+<!-- 商品推荐 -->
+    <!-- 商品推荐 -->
+<view class="recommend-max-box">
+    <view class="title">
+        <text class="title-text">菜品信息推荐</text>
+    </view>
+<view class="recommend-list-three-box">
+<view class="recommend-three-item-box"
+      catchtap="toDetail" data-tablename="caipinxinxi" data-item="{{item}}"   wx:for="{{caipinxinxiList}}"  wx:key="index">
+    <image  src="{{item.caipintupian}}" mode="aspectFill" class="recommend-img-three"/>
+<view class="recommend-right-three">
+                        <view  class="recommend-title-three">{{item.caipinmingcheng}}</view>
+                                                                                                                                            <view class="recommend-three-pirce">￥{{item.price}}</view>
+            </view>
+</view>
+</view>
+
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+    </view>
+</view>

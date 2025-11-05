@@ -1,0 +1,71 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+<view class="detail-box">
+
+
+    <!-- ${column.loginUser}, shangjiamingcheng,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">商家名称：</view>
+<view class="detail-item-text">{{detailList.shangjiamingcheng}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, lianxidianhua,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">联系电话：</view>
+<view class="detail-item-text">{{detailList.lianxidianhua}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, shangjiadizhi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">商家地址：</view>
+<view class="detail-item-text">{{detailList.shangjiadizhi}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, lianxiren,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">联系人：</view>
+<view class="detail-item-text">{{detailList.lianxiren}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

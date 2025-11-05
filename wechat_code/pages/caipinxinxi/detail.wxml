@@ -1,0 +1,152 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#ffffff'   indicator-active-color="#ff746d"   autoplay="{{true}}"  circular="{{true}}">
+<swiper-item class="swiper-item"  wx:for="{{picture}}"   wx:key="{{index}}">
+    <image src="{{baseURL+item}}" mode="aspectFit"   class="swiper-img"></image>
+    <view   wx:if="$conf.menu.flag"  class="swiper-title">{{item.title}}</view>
+</swiper-item>
+</swiper>
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+<view class="price-box">
+    <view class="price-price-box">
+        <text class="yuan">￥</text>
+        <text class="price-num">{{detailList.price}}</text>
+    </view>
+    <view  wx:if="{{islike}}" class="iconfont icon-likefill2  storeUp"  bind:tap="cancelLikeTap"></view>
+    <view wx:else="" class="iconfont   icon-likeline1 cancel-storeUp"   bind:tap="likeTap"></view>
+</view>
+
+<view class="detail-item-box" >
+<view class="detail-item-label">菜品名称：</view>
+<view class="detail-item-text">{{detailList.caipinmingcheng}}</view>
+</view>
+<view class="detail-detail-img-box">
+<view class="detail-item-label">菜品图片：</view>
+<image class="detail-detail-img-img" wx:if="{{detailList.caipintupian}}"  src="{{baseURL+picture[0]}}"></image>
+</view>
+    <!-- ${column.loginUser}, caipinfenlei,下-->
+<view class="detail-item-box" >
+<view class="detail-item-label">菜品分类：</view>
+<view class="detail-item-text">{{detailList.caipinfenlei}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, kouwei,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">口味：</view>
+<view class="detail-item-text">{{detailList.kouwei}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, shangjiazhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">商家账号：</view>
+<view class="detail-item-text">{{detailList.shangjiazhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, shangjiamingcheng,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">商家名称：</view>
+<view class="detail-item-text">{{detailList.shangjiamingcheng}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, shangjiadizhi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">商家地址：</view>
+<view class="detail-item-text">{{detailList.shangjiadizhi}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, storeupnum,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">收藏数量：</view>
+<view class="detail-item-text">{{detailList.storeupnum}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">最近点击时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, price,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">价格：</view>
+<view class="detail-item-text">{{detailList.price}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+<view class="textarea-box">
+<view class="textarea-label">菜品详情</view>
+<view class="textarea-text">
+    <rich-text nodes="{{detailList.caipinxiangqing}}"></rich-text>
+</view>
+</view>
+
+
+<view class="commment-box">
+<view class="commment-header">
+<view class="commment-title">评论</view>
+<view class="comment-add-box" bind:tap="addCommentap">
+            <view class="comment-add-icon" class="iconfont icon-xinzeng5"></view>
+    <view class="comment-add-text">添加评论</view>
+</view>
+</view>
+<view class="commment-item" wx:for="{{commmentList}}" wx:key="index">
+<view class="comment-item-user">
+    <image class="item-avatar" src="{{baseURL+item.avatarurl}}" mode="aspectFit" />
+    <view class="item-nickname">{{item.nickname}}</view>
+</view>
+<view :style='{"margin":"8rpx 0 8rpx 0","lineHeight":"48rpx","fontSize":"28rpx","color":"#666666","textIndent":"2em"}' class="text-gray text-content text-df">
+    </view>
+<view class="commment-item-box">
+    <rich-text nodes="{{item.content}}" />
+</view>
+<view class="commment-time">{{item.addtime}}</view>
+</view>
+</view>
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+<button      bind:tap="addCart"  class="addCart">加入购物车</button>
+<view         class="addCart"  bind:tap="onBuyTap">立即购买</view>
+
+    
+
+
+</view>
+
+</view>
+</view>

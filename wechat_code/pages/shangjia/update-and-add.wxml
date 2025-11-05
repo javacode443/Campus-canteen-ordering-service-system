@@ -1,0 +1,96 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <view class="item-box">
+        <view class="item-label">商家账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shangjiazhanghao==true}}"  placeholder="商家账号" model:value="{{shangjiazhanghao}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">商家密码</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shangjiamima==true}}"  placeholder="商家密码" model:value="{{shangjiamima}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">商家名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shangjiamingcheng==true}}"  placeholder="商家名称" model:value="{{shangjiamingcheng}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">联系电话</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.lianxidianhua==true}}"  placeholder="联系电话" model:value="{{lianxidianhua}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">商家地址</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shangjiadizhi==true}}"  placeholder="商家地址" model:value="{{shangjiadizhi}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">联系人</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.lianxiren==true}}"  placeholder="联系人" model:value="{{lianxiren}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

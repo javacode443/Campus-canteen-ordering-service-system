@@ -1,0 +1,122 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <view class="item-box">
+        <view class="item-label">菜品名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.caipinmingcheng==true}}"  placeholder="菜品名称" model:value="{{caipinmingcheng}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadcaipintupian">
+    <view   class="item-label">菜品图片</view>
+    <image  src="{{caipintupianPath?caipintupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label" >菜品分类</view>
+<picker   class="down-item-picker"     bindchange="caipinfenleiChange" value="{{caipinfenleiIndex}}"  range="{{caipinfenleiList}}">
+    <view class="down-item-picker-text">
+        {{caipinfenleiIndex||caipinfenleiIndex==0?caipinfenleiList[caipinfenleiIndex]:"请选择菜品分类"}}
+    </view>
+</picker>
+</view>
+
+    <view class="item-box">
+        <view class="item-label">口味</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.kouwei==true}}"  placeholder="口味" model:value="{{kouwei}}" />
+    </view>
+
+    <com-edit></com-edit>
+
+    <view class="item-box">
+        <view class="item-label">商家账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shangjiazhanghao==true}}"  placeholder="商家账号" model:value="{{shangjiazhanghao}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">商家名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shangjiamingcheng==true}}"  placeholder="商家名称" model:value="{{shangjiamingcheng}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">商家地址</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shangjiadizhi==true}}"  placeholder="商家地址" model:value="{{shangjiadizhi}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">价格</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.price==true}}"  placeholder="价格" model:value="{{price}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
